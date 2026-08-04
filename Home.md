@@ -15,14 +15,14 @@ OrbitQL brings authorization, field and row permissions, payload validation, wor
 
 | I want to… | Start here |
 |---|---|
-| Understand the idea | [The OrbitQL mental model](Learn-OrbitQL.md) |
-| Try a concrete request | [Explore the demo](Explore-the-Demo.md) |
-| Write policy configuration | [Build with OrbitQL](Build-with-OrbitQL.md) |
-| Find exact syntax | [DSL reference](DSL-Reference.md) |
-| Solve a common access problem | [Recipes](Recipes.md) |
-| Understand internals | [Understand the engine](Understand-the-Engine.md) |
-| Evaluate risk and boundaries | [Security](Security.md) |
-| Contribute | [Develop OrbitQL](Develop-OrbitQL.md) |
+| Understand the idea | [The OrbitQL mental model](Learn-OrbitQL) |
+| Try a concrete request | [Explore the demo](Explore-the-Demo) |
+| Write policy configuration | [Build with OrbitQL](Build-with-OrbitQL) |
+| Find exact syntax | [DSL reference](DSL-Reference) |
+| Solve a common access problem | [Recipes](Recipes) |
+| Understand internals | [Understand the engine](Understand-the-Engine) |
+| Evaluate risk and boundaries | [Security](Security) |
+| Contribute | [Develop OrbitQL](Develop-OrbitQL) |
 
 ## What OrbitQL controls
 
@@ -45,4 +45,4 @@ This Wiki uses three status labels:
 - **Experimental** — implemented, but API stability and compatibility are not guaranteed.
 - **Planned** — product direction only; not documented as callable functionality.
 
-Start with [Choose Your Path →](Choose-Your-Path.md)
+Start with [Choose Your Path →](Choose-Your-Path)
