@@ -87,4 +87,4 @@ The joined table must also expose the applicable endpoint and role permissions f
 
 Use an array in `data`, and ensure payload-dependent rules are tested for every item shape. Add database constraints for invariants that must survive every access path.
 
-[← Triggers & Extensibility](Triggers-and-Extensibility.md) · [DSL Reference →](DSL-Reference.md)
+[← Triggers & Extensibility](Triggers-and-Extensibility) · [DSL Reference →](DSL-Reference)
