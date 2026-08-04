@@ -11,7 +11,7 @@ OrbitQL brings authorization, field and row permissions, payload validation, wor
 > [!WARNING]
 > OrbitQL is experimental. The public package, stable API contract, versioned releases, and production compatibility matrix are not available yet. Use the repository and demo for evaluation; expect breaking changes.
 
-## Choose your path
+## Find what you need
 
 | I want to… | Start here |
 |---|---|
