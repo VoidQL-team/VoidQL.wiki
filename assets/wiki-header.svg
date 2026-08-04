@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">OrbitQL documentation</title><desc id="desc">OrbitQL documentation banner with orbital rings on GitHub dark background.</desc>
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="55%"><stop offset="0" stop-color="#6e7681" stop-opacity=".28"/><stop offset=".55" stop-color="#30363d" stop-opacity=".13"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f6fc" stop-opacity=".82"/><stop offset=".45" stop-color="#8c959f" stop-opacity=".22"/><stop offset="1" stop-color="#30363d" stop-opacity=".05"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+    <pattern id="stars" width="110" height="78" patternUnits="userSpaceOnUse"><circle cx="14" cy="22" r="1" fill="#8c959f" opacity=".35"/><circle cx="74" cy="57" r=".8" fill="#f0f6fc" opacity=".2"/></pattern>
+  </defs>
+  <rect width="1600" height="520" fill="#0d1117"/><rect width="1600" height="520" fill="url(#stars)"/>
+  <circle cx="800" cy="260" r="300" fill="url(#halo)"/>
+  <ellipse cx="800" cy="260" rx="410" ry="150" fill="none" stroke="#8c959f" stroke-opacity=".15" stroke-width="28" filter="url(#glow)"/>
+  <ellipse cx="800" cy="260" rx="410" ry="150" fill="none" stroke="url(#ring)" stroke-width="2" transform="rotate(-12 800 260)"/>
+  <ellipse cx="800" cy="260" rx="260" ry="260" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <circle cx="800" cy="260" r="235" fill="none" stroke="#8c959f" stroke-opacity=".12"/>
+  <text x="800" y="245" fill="#f0f6fc" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="750" font-size="62" letter-spacing="-2">OrbitQL</text>
+  <text x="800" y="300" fill="#8c959f" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="500" font-size="23" letter-spacing="4">DOCUMENTATION</text>
+</svg>
