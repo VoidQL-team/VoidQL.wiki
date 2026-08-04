@@ -65,4 +65,4 @@ join: [{ table: "users", type: "INNER", on: { "orders.user_id": "users.id" } }]
 > [!CAUTION]
 > The current top-level phase implementation builds and executes multiple phases concurrently. Do not assume ordering or data dependency between separate phases.
 
-[← Build with OrbitQL](Build-with-OrbitQL.md) · [Authorization Patterns →](Authorization-Patterns.md)
+[← Build with OrbitQL](Build-with-OrbitQL) · [Authorization Patterns →](Authorization-Patterns)
