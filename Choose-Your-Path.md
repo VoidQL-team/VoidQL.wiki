@@ -1,25 +1,14 @@
 # Choose Your Path
 
-OrbitQL documentation is designed to be consulted by goal, not read as one long manual.
+OrbitQL documentation is not a manual you need to read from beginning to end. Choose the route that matches your goal and follow only the pages you need, in the right order.
 
-## I am evaluating OrbitQL
+**Start at ① → follow the orbit**
 
-Read [Learn OrbitQL](Learn-OrbitQL.md), then inspect [Current Status and Limitations](Current-Status-and-Limitations.md) and [Security](Security.md). These pages distinguish the implemented engine from future product direction.
+| 🔭 **Evaluate OrbitQL** | 🚀 **See It Work** | 🧭 **Write Policies** | 🔐 **Solve a Use Case** | 🛠️ **Build the Engine** |
+| :---: | :---: | :---: | :---: | :---: |
+| <sub>Understand the value — and its boundaries.</sub> | <sub>Move from a live request to generated SQL.</sub> | <sub>Build confidently, then check exact syntax.</sub> | <sub>Turn an authorization problem into a pattern.</sub> | <sub>Understand the internals and contribute.</sub> |
+| ① [Learn OrbitQL](Learn-OrbitQL)<br>② [Status & Limitations](Current-Status-and-Limitations)<br>③ [Security](Security) | ① [Explore the Demo](Explore-the-Demo)<br>② [Your First Policy](Your-First-Policy)<br>③ [From Request to SQL](From-Request-to-SQL) | ① [Build with OrbitQL](Build-with-OrbitQL)<br>② [DSL Reference](DSL-Reference)<br>③ [Operators](Operators) | ① [Authorization Patterns](Authorization-Patterns)<br>② [Recipes](Recipes) | ① [Understand the Engine](Understand-the-Engine)<br>② [Develop OrbitQL](Develop-OrbitQL) |
 
-## I want to see it work
+---
 
-Open [Explore the Demo](Explore-the-Demo.md), then follow [Your First Policy](Your-First-Policy.md) and [From Request to SQL](From-Request-to-SQL.md).
-
-## I am writing policies
-
-Use [Build with OrbitQL](Build-with-OrbitQL.md) for the guided path. Keep [DSL Reference](DSL-Reference.md) and [Operators](Operators.md) open for exact shapes.
-
-## I have a concrete authorization problem
-
-Go directly to [Authorization Patterns](Authorization-Patterns.md) or [Recipes](Recipes.md).
-
-## I am contributing to the engine
-
-Start with [Understand the Engine](Understand-the-Engine.md), then read [Develop OrbitQL](Develop-OrbitQL.md).
-
-[← Home](Home.md) · [Explore the Demo →](Explore-the-Demo.md)
+[← Home](Home) · [Explore the Demo →](Explore-the-Demo)
