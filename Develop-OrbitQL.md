@@ -53,4 +53,4 @@ Update `EndpointType`, `StructuredQuery`, orchestration in `index.ts`, the Drizz
 - Add CI across supported drivers.
 - Add security reporting and a threat model.
 
-[← Troubleshooting](Troubleshooting.md) · [Roadmap →](Roadmap.md)
+[← Troubleshooting](Troubleshooting) · [Roadmap →](Roadmap)
