@@ -39,6 +39,6 @@
 
 ## Planned, not implemented as a product surface
 
-The management interface, integration tooling, authorization visualization, rule debugging, live policy editing, and SaaS subscription tiers belong to the future direction described in [Roadmap](Roadmap.md).
+The management interface, integration tooling, authorization visualization, rule debugging, live policy editing, and SaaS subscription tiers belong to the future direction described in [Roadmap](Roadmap).
 
-[← From Request to SQL](From-Request-to-SQL.md) · [Learn OrbitQL →](Learn-OrbitQL.md)
+[← From Request to SQL](From-Request-to-SQL) · [Learn OrbitQL →](Learn-OrbitQL)
