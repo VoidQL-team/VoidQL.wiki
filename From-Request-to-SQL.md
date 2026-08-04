@@ -26,4 +26,4 @@ The current implementation executes a single built query inside `db.transaction`
 
 Calling `compile` produces a plan with `execute()`. A single request returns `{ ok, data }` or `{ ok: false, error }`. Phase requests return nested phase results.
 
-[← Your First Policy](Your-First-Policy.md) · [Status & Limitations →](Current-Status-and-Limitations.md)
+[← Your First Policy](Your-First-Policy) · [Status & Limitations →](Current-Status-and-Limitations)
