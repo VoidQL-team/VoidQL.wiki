@@ -22,4 +22,4 @@ Use it to compare four things side by side:
 
 **Demo:** [Open the OrbitQL playground →](DEMO_URL)
 
-[← Choose Your Path](Choose-Your-Path.md) · [Your First Policy →](Your-First-Policy.md)
+[← Choose Your Path](Choose-Your-Path) · [Your First Policy →](Your-First-Policy)
