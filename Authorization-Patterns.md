@@ -55,4 +55,4 @@ Prefer an explicit `admin` branch such as `ALL` over hidden exceptions. This kee
 - Relying on response filtering after unauthorized rows were fetched.
 - Treating field denial as a substitute for tenant row isolation.
 
-[← Query Operations](Query-Operations.md) · [Validation & Workflows →](Validation-and-Workflows.md)
+[← Query Operations](Query-Operations) · [Validation & Workflows →](Validation-and-Workflows)
