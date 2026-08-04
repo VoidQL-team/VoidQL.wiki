@@ -40,4 +40,4 @@ If your access model is very small, static, and already clear, a simpler middlew
 
 Yes. The supplied repository includes the MIT License.
 
-[← Roadmap](Roadmap.md) · [Home →](Home.md)
+[← Roadmap](Roadmap) · [Home →](Home)
