@@ -34,4 +34,4 @@ This page separates hardening work from product direction. It is not a promise o
 > [!NOTE]
 > SaaS capabilities and subscription tiers are planned direction. They are not features of the supplied open-source repository snapshot.
 
-[← Develop OrbitQL](Develop-OrbitQL.md) · [FAQ →](FAQ.md)
+[← Develop OrbitQL](Develop-OrbitQL) · [FAQ →](FAQ)
