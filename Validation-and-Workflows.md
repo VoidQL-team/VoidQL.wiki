@@ -42,4 +42,4 @@ The current code returns generic thrown errors rather than a stable, typed error
 > [!IMPORTANT]
 > OrbitQL policy checks complement database constraints; they do not replace `NOT NULL`, unique, foreign-key, check constraints, or transaction isolation appropriate to the domain.
 
-[← Authorization Patterns](Authorization-Patterns.md) · [Triggers & Extensibility →](Triggers-and-Extensibility.md)
+[← Authorization Patterns](Authorization-Patterns) · [Triggers & Extensibility →](Triggers-and-Extensibility)
