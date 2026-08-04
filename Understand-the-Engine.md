@@ -43,6 +43,6 @@ The resolver supports contextual tokens used in repository examples, including u
 - The plan/execution split allows validation before the operation runs.
 - Triggers execute within the database transaction.
 
-For contributor setup, continue to [Develop OrbitQL](Develop-OrbitQL.md).
+For contributor setup, continue to [Develop OrbitQL](Develop-OrbitQL).
 
-[← Operators](Operators.md) · [Security →](Security.md)
+[← Operators](Operators) · [Security →](Security)
