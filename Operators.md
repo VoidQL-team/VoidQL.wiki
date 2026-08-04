@@ -68,4 +68,4 @@ The condition builder additionally handles `BETWEEN`, `NOT BETWEEN`, `EXISTS`, a
 
 Use `and`, `or`, and `not` to create nested conditions. Empty arrays and ambiguous condition objects should be avoided; prefer explicit, testable expressions.
 
-[← DSL Reference](DSL-Reference.md) · [Engine →](Understand-the-Engine.md)
+[← DSL Reference](DSL-Reference) · [Engine →](Understand-the-Engine)
