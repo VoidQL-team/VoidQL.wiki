@@ -1,4 +1,4 @@
-<h1 align="center">🪐 OrbitQL Wiki</h1>
+<h2 align="center">🪐 OrbitQL Wiki</h2>
 
 ---
 
