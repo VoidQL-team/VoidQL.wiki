@@ -1,6 +1,6 @@
 # Build with OrbitQL
 
-This page is the guided implementation map. Exact types are in [DSL Reference](DSL-Reference.md).
+This page is the guided implementation map. Exact types are in [DSL Reference](DSL-Reference).
 
 ## 1. Define the structure
 
@@ -70,4 +70,4 @@ Compilation can reject invalid tables, fields, endpoints, roles, or policy shape
 - Test both allowed and denied paths.
 - Route all protected access through OrbitQL if OrbitQL is your enforcement boundary.
 
-[← Learn OrbitQL](Learn-OrbitQL.md) · [Query Operations →](Query-Operations.md)
+[← Learn OrbitQL](Learn-OrbitQL) · [Query Operations →](Query-Operations)
