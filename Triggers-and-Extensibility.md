@@ -44,4 +44,4 @@ For updates and deletes, the engine can capture values before execution; mutatio
 > [!CAUTION]
 > Trigger configuration is powerful and its exported type combines several action shapes. Until the API stabilizes, use repository examples and tests as the executable source of truth.
 
-[← Validation & Workflows](Validation-and-Workflows.md) · [Recipes →](Recipes.md)
+[← Validation & Workflows](Validation-and-Workflows) · [Recipes →](Recipes)
