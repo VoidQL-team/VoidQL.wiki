@@ -59,7 +59,7 @@ const plan = await compile(db, request, currentUser, currentRole, structure);
 const result = await plan.execute();
 ```
 
-Compilation can reject invalid tables, fields, endpoints, roles, or policy shapes. Execution returns the result envelope described in [Errors and Results](Errors-and-Results.md).
+Compilation can reject invalid tables, fields, endpoints, roles, or policy shapes. Execution returns the result envelope described in [Errors and Results](Errors-and-Results).
 
 ## Build checklist
 
