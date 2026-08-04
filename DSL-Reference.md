@@ -117,6 +117,6 @@ type QueryPhase = {
 };
 ```
 
-See [Operators](Operators.md), [Errors and Results](Errors-and-Results.md), and [Triggers and Extensibility](Triggers-and-Extensibility.md).
+See [Operators](Operators), [Errors and Results](Errors-and-Results), and [Triggers and Extensibility](Triggers-and-Extensibility).
 
-[← Recipes](Recipes.md) · [Operators →](Operators.md)
+[← Recipes](Recipes) · [Operators →](Operators)
