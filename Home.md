@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="assets/wiki-header.svg" alt="OrbitQL Documentation" width="100%" />
+  <img src="assets/wiki-header.png" alt="OrbitQL Documentation" width="100%" />
 
-  <p><strong>Centralize the chaos. Keep systems in orbit.</strong></p>
   <p>Technical documentation for OrbitQL, a policy-driven SQL handler for TypeScript backends.</p>
 </div>
 

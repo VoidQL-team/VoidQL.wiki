@@ -2,10 +2,13 @@
   <title id="title">How OrbitQL works</title>
   <desc id="desc">Structured API request flows through the policy handler and SQL query builder to the database.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#bdbdbd"/></marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#bdbdbd"/>
+    </marker>
     <radialGradient id="orb" cx="50%" cy="42%" r="58%"><stop offset="0" stop-color="#21262d"/><stop offset="1" stop-color="#0d1117"/></radialGradient>
   </defs>
-  <rect width="1200" height="330" rx="22" fill="#0d1117"/><circle cx="1095" cy="30" r="165" fill="url(#orb)" stroke="#30363d"/>
+  <rect width="1200" height="330" rx="22" fill="#0d1117"/>
+  <circle cx="1095" cy="30" r="165" fill="url(#orb)" stroke="#30363d"/>
   <circle cx="81" cy="52" r="1.5" fill="#fff" opacity=".65"/><circle cx="1143" cy="267" r="1.5" fill="#fff" opacity=".5"/>
   <text x="60" y="60" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="700">How OrbitQL works</text>
   <text x="60" y="89" fill="#8b949e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Authorization stays connected to the SQL operation that executes.</text>
