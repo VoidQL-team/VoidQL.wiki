@@ -46,4 +46,4 @@ Conceptually, the user context turns the policy into an ownership filter equival
 > [!IMPORTANT]
 > The repository package metadata still uses the earlier `@polaris/core` name. Until the package and import path are finalized, import examples should be adapted to the local repository rather than copied as a stable npm instruction.
 
-[← Explore the Demo](Explore-the-Demo.md) · [From Request to SQL →](From-Request-to-SQL.md)
+[← Explore the Demo](Explore-the-Demo) · [From Request to SQL →](From-Request-to-SQL)
