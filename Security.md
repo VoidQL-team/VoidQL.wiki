@@ -50,4 +50,4 @@ The project is experimental, has no published threat model or security audit in 
 
 The supplied `SECURITY.md` asks reporters to open an issue, but public issue disclosure is not appropriate for an unpatched vulnerability. Before launch, replace it with a private reporting address or GitHub private vulnerability reporting instructions.
 
-[← Understand the Engine](Understand-the-Engine.md) · [Troubleshooting →](Troubleshooting.md)
+[← Understand the Engine](Understand-the-Engine) · [Troubleshooting →](Troubleshooting)
