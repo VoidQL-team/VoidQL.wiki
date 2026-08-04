@@ -37,4 +37,4 @@ Role, field, and row checks compose. A role can be allowed to perform `PUT`, res
 
 OrbitQL is most useful when authorization complexity already exists. For a small application with one or two static role checks, a simpler design may be easier to operate.
 
-[← Status & Limitations](Current-Status-and-Limitations.md) · [Build with OrbitQL →](Build-with-OrbitQL.md)
+[← Status & Limitations](Current-Status-and-Limitations) · [Build with OrbitQL →](Build-with-OrbitQL)
