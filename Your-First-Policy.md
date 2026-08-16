@@ -1,5 +1,3 @@
-# Your First OrbitQL Policy
-
 This example allows administrators to read every `orders` field while regular users may read selected fields only on their own rows.
 
 ```ts
