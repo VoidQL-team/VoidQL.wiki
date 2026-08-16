@@ -1,5 +1,3 @@
-# Build with OrbitQL
-
 This page is the guided implementation map. Exact types are in [DSL Reference](DSL-Reference).
 
 ## 1. Define the structure
