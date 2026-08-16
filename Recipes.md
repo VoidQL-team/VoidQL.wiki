@@ -1,5 +1,3 @@
-# Recipes
-
 These recipes are composable starting points. Replace table and field names with your Drizzle schema.
 
 ## User can access only their own records
