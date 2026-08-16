@@ -1,5 +1,3 @@
-# Learn OrbitQL
-
 ## The mental model
 
 OrbitQL treats database access as a policy-constrained operation rather than a raw query. Five inputs determine the outcome:
