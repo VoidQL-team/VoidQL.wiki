@@ -1,5 +1,3 @@
-# Authorization Patterns
-
 ## Role-based access
 
 Define a permission branch on each endpoint for each supported role. Missing roles are rejected.
