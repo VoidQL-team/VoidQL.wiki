@@ -16,18 +16,16 @@
 - Independent query phases and transactional phases.
 - Before and after triggers.
 - Multiple Drizzle database type definitions.
+- Published npm package as beta (0.9.0)
 
 ## Not yet a stable public product contract
 
-- No published OrbitQL npm package or stable import path.
-- Package metadata and repository URLs still reference Polaris.
 - No semantic release history or compatibility matrix.
 - No declared Node runtime range.
 - No evidence that every database in the broad TypeScript union is covered by CI.
 - No stable error codes.
 - No formal threat model or third-party audit.
 - Several public/security-sensitive structures use `any`.
-- Documentation placeholders such as `DEMO_URL` remain to be replaced.
 
 ## Important behavioral caveats
 
