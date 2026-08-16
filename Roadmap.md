@@ -1,5 +1,3 @@
-# Roadmap
-
 This page separates hardening work from product direction. It is not a promise of dates or release scope.
 
 ## Foundation for a stable open-source release
