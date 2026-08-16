@@ -1,5 +1,3 @@
-# DSL Reference
-
 This page reflects the exported types in the supplied repository snapshot.
 
 ## Entry point
