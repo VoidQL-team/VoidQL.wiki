@@ -1,5 +1,3 @@
-# Triggers and Extensibility
-
 Endpoint triggers run around the selected database operation inside the operation transaction.
 
 ```ts
