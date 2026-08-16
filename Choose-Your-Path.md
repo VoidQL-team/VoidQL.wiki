@@ -1,5 +1,3 @@
-# Choose Your Path
-
 OrbitQL documentation is not a manual you need to read from beginning to end. Choose the route that matches your goal and follow only the pages you need, in the right order.
 
 
