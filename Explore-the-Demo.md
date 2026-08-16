@@ -1,5 +1,3 @@
-# Explore the Demo
-
 The interactive playground is the safest first contact while OrbitQL has no documented stable package release.
 
 Use it to compare four things side by side:
