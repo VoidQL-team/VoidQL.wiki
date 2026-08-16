@@ -1,5 +1,3 @@
-# Operators
-
 ## Exported safe operators
 
 | Category | Operators |
