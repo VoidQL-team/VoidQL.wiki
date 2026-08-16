@@ -1,5 +1,3 @@
-# Query Operations
-
 OrbitQL models four HTTP-like operation types.
 
 | Type | Database intent | Main request properties |
