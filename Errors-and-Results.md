@@ -1,5 +1,3 @@
-# Errors and Results
-
 ## Single request
 
 ```ts
