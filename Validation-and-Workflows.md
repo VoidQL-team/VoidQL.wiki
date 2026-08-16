@@ -1,5 +1,3 @@
-# Validation and Workflows
-
 OrbitQL conditions can refer to incoming data and contextual values, allowing authorization to depend on the requested mutation.
 
 ## Payload references
