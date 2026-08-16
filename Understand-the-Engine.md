@@ -1,5 +1,3 @@
-# Understand the Engine
-
 ## Module map
 
 | Module | Responsibility |
