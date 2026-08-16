@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## Is OrbitQL an ORM?
 
 No. The current engine uses Drizzle to construct and execute database operations. OrbitQL adds a structured request and policy layer around that work.
