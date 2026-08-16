@@ -1,5 +1,3 @@
-# Develop OrbitQL
-
 ## Repository structure
 
 ```text
