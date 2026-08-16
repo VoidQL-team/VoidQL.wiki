@@ -1,5 +1,3 @@
-# Current Status and Limitations
-
 **Status: experimental, under active development.** APIs and configuration may change before a stable release.
 
 ## Implemented in the supplied snapshot
