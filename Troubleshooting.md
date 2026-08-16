@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Role is not allowed
 
 Confirm that the selected table has an endpoint for the exact operation and that the endpoint includes the server-resolved role key. `NONE` is an explicit deny; an absent role is also rejected.
