@@ -1,5 +1,3 @@
-# From Request to SQL
-
 ![OrbitQL processing pipeline](assets/pipeline.svg)
 
 ## 1. Resolve the table and endpoint
