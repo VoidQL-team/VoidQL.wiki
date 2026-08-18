@@ -15,9 +15,6 @@ Use it to compare four things side by side:
 4. Try a mutation whose `$data` violates a policy.
 5. Compare an independent `QUERY` phase with a `TRANSACTION` phase.
 
-> [!NOTE]
-> Replace `DEMO_URL` with the deployed playground URL before publishing this page.
-
-**Demo:** [Open the OrbitQL playground →](DEMO_URL)
+**Demo:** [Open the OrbitQL playground →](https://orbitql.dev/)
 
 [← Choose Your Path](Choose-Your-Path) · [Your First Policy →](Your-First-Policy)
