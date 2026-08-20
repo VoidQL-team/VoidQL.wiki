@@ -48,7 +48,7 @@ Prefer an explicit `admin` branch such as `ALL` over hidden exceptions. This kee
 ## Anti-patterns
 
 - Trusting a role string supplied by the client.
-- Adding OrbitQL checks to reads but bypassing them for background jobs or mutations.
+- Adding VoidQL checks to reads but bypassing them for background jobs or mutations.
 - Using `ALL` for convenience without a documented reason.
 - Relying on response filtering after unauthorized rows were fetched.
 - Treating field denial as a substitute for tenant row isolation.
