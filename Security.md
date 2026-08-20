@@ -1,4 +1,4 @@
-OrbitQL can be an authorization enforcement layer only for operations that actually pass through it. Its security boundary includes the application session, structure configuration, Drizzle schema, database driver, trigger functions, and every alternate database access path.
+VoidQL can be an authorization enforcement layer only for operations that actually pass through it. Its security boundary includes the application session, structure configuration, Drizzle schema, database driver, trigger functions, and every alternate database access path.
 
 ## What the implementation provides
 
