@@ -46,7 +46,7 @@ Update `EndpointType`, `StructuredQuery`, orchestration in `index.ts`, the Drizz
 
 - Reduce `any` in policy and trigger types.
 - Define a typed error taxonomy.
-- Align package/repository naming with OrbitQL.
+- Align package/repository naming with VoidQL.
 - Publish supported Node, TypeScript, Drizzle, and database versions.
 - Add CI across supported drivers.
 - Add security reporting and a threat model.
