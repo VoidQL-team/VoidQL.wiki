@@ -1,4 +1,4 @@
-OrbitQL models four HTTP-like operation types.
+VoidQL models four HTTP-like operation types.
 
 | Type | Database intent | Main request properties |
 |---|---|---|
@@ -63,4 +63,4 @@ join: [{ table: "users", type: "INNER", on: { "orders.user_id": "users.id" } }]
 > [!CAUTION]
 > The current top-level phase implementation builds and executes multiple phases concurrently. Do not assume ordering or data dependency between separate phases.
 
-[← Build with OrbitQL](Build-with-OrbitQL) · [Authorization Patterns →](Authorization-Patterns)
+[← Build with VoidQL](Build-with-VoidQL) · [Authorization Patterns →](Authorization-Patterns)
