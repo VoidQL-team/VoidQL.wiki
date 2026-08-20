@@ -40,4 +40,4 @@ Queries inside a `TRANSACTION` phase run sequentially. Separate top-level phases
 6. Run the closest repository test or add a denied-path regression test.
 7. Capture internal errors securely without returning them to clients.
 
-[← Security](Security) · [Develop OrbitQL →](Develop-OrbitQL)
+[← Security](Security) · [Develop VoidQL →](Develop-VoidQL)
