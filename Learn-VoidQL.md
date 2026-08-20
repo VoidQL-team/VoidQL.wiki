@@ -1,6 +1,6 @@
 ## The mental model
 
-OrbitQL treats database access as a policy-constrained operation rather than a raw query. Five inputs determine the outcome:
+VoidQL treats database access as a policy-constrained operation rather than a raw query. Five inputs determine the outcome:
 
 | Input | Purpose |
 |---|---|
@@ -31,8 +31,8 @@ Role, field, and row checks compose. A role can be allowed to perform `PUT`, res
 | Query builder alone | Builds database operations but does not define the application authorization model |
 | Basic RBAC | Usually answers operation access, not field, row, payload, and transition rules together |
 | Database-native RLS | Lives in the database and may not directly express application payload or trigger context |
-| GraphQL engine | Usually exposes a schema-driven API layer; OrbitQL is intended for an existing TypeScript backend |
+| GraphQL engine | Usually exposes a schema-driven API layer; VoidQL is intended for an existing TypeScript backend |
 
-OrbitQL is most useful when authorization complexity already exists. For a small application with one or two static role checks, a simpler design may be easier to operate.
+VoidQL is most useful when authorization complexity already exists. For a small application with one or two static role checks, a simpler design may be easier to operate.
 
-[← Status & Limitations](Current-Status-and-Limitations) · [Build with OrbitQL →](Build-with-OrbitQL)
+[← Status & Limitations](Current-Status-and-Limitations) · [Build with VoidQL →](Build-with-VoidQL)
