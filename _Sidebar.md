@@ -1,6 +1,4 @@
-<h2 align="center">🪐 OrbitQL Wiki</h2>
-
-
+<h2 align="center">🪐 VoidQL Wiki</h2>
 
 **Start Here**
 
@@ -13,8 +11,8 @@
 
 **Learn & Build**
 
-- [Learn OrbitQL](Learn-OrbitQL)
-- [Build with OrbitQL](Build-with-OrbitQL)
+- [Learn VoidQL](Learn-VoidQL)
+- [Build with VoidQL](Build-with-VoidQL)
 - [Query Operations](Query-Operations)
 - [Authorization Patterns](Authorization-Patterns)
 - [Validation & Workflows](Validation-and-Workflows)
@@ -32,6 +30,6 @@
 
 - [Understand the Engine](Understand-the-Engine)
 - [Security](Security)
-- [Develop OrbitQL](Develop-OrbitQL)
+- [Develop VoidQL](Develop-VoidQL)
 - [Roadmap](Roadmap)
 - [FAQ](FAQ)
