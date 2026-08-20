@@ -1,30 +1,30 @@
 <div align="center">
-  <img src="assets/wiki-header.png" alt="OrbitQL Documentation" width="100%" />
+  <img src="assets/wiki-header.png" alt="VoidQL Documentation" width="100%" />
 
-  <p>Technical documentation for OrbitQL, a policy-driven SQL handler for TypeScript backends.</p>
+  <p>Technical documentation for VoidQL, a policy-driven SQL handler for TypeScript backends.</p>
 </div>
 
 ---
 
-OrbitQL brings authorization, field and row permissions, payload validation, workflow rules, and SQL construction into one declarative layer. A request is checked against the policy for its table, operation, and role before the corresponding Drizzle operation executes.
+VoidQL brings authorization, field and row permissions, payload validation, workflow rules, and SQL construction into one declarative layer. A request is checked against the policy for its table, operation, and role before the corresponding Drizzle operation executes.
 
 > [!WARNING]
-> OrbitQL is experimental. The public package, stable API contract, versioned releases, and production compatibility matrix are not available yet. Use the repository and demo for evaluation; expect breaking changes.
+> VoidQL is experimental. The public package, stable API contract, versioned releases, and production compatibility matrix are not available yet. Use the repository and demo for evaluation; expect breaking changes.
 
 ## Find what you need
 
 | I want to… | Start here |
 |---|---|
-| Understand the idea | [The OrbitQL mental model](Learn-OrbitQL) |
+| Understand the idea | [The VoidQL mental model](Learn-VoidQL) |
 | Try a concrete request | [Explore the demo](Explore-the-Demo) |
-| Write policy configuration | [Build with OrbitQL](Build-with-OrbitQL) |
+| Write policy configuration | [Build with VoidQL](Build-with-VoidQL) |
 | Find exact syntax | [DSL reference](DSL-Reference) |
 | Solve a common access problem | [Recipes](Recipes) |
 | Understand internals | [Understand the engine](Understand-the-Engine) |
 | Evaluate risk and boundaries | [Security](Security) |
-| Contribute | [Develop OrbitQL](Develop-OrbitQL) |
+| Contribute | [Develop VoidQL](Develop-VoidQL) |
 
-## What OrbitQL controls
+## What VoidQL controls
 
 | Layer | Question answered |
 |---|---|
@@ -35,7 +35,7 @@ OrbitQL brings authorization, field and row permissions, payload validation, wor
 | Workflow | Is this state change valid now? |
 | Execution | Which triggers and transactional steps run around the operation? |
 
-![OrbitQL processing pipeline](assets/pipeline.svg)
+![VoidQL processing pipeline](assets/pipeline.svg)
 
 ## Documentation contract
 
