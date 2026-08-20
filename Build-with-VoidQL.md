@@ -66,6 +66,6 @@ Compilation can reject invalid tables, fields, endpoints, roles, or policy shape
 - Prefer qualified field names in joins and complex conditions.
 - Treat `$user` values as trusted only if the application constructed the session securely.
 - Test both allowed and denied paths.
-- Route all protected access through OrbitQL if OrbitQL is your enforcement boundary.
+- Route all protected access through VoidQL if VoidQL is your enforcement boundary.
 
-[← Learn OrbitQL](Learn-OrbitQL) · [Query Operations →](Query-Operations)
+[← Learn VoidQL](Learn-VoidQL) · [Query Operations →](Query-Operations)
