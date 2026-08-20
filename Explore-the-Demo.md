@@ -1,4 +1,4 @@
-The interactive playground is the safest first contact while OrbitQL has no documented stable package release.
+The interactive playground is the safest first contact while VoidQL has no documented stable package release.
 
 Use it to compare four things side by side:
 
@@ -15,6 +15,6 @@ Use it to compare four things side by side:
 4. Try a mutation whose `$data` violates a policy.
 5. Compare an independent `QUERY` phase with a `TRANSACTION` phase.
 
-**Demo:** [Open the OrbitQL playground →](https://demo.orbitql.dev/)
+**Demo:** [Open the VoidQL playground →](https://demo.voidQL.dev/)
 
 [← Choose Your Path](Choose-Your-Path) · [Your First Policy →](Your-First-Policy)
