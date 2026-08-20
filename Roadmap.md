@@ -2,7 +2,7 @@ This page separates hardening work from product direction. It is not a promise o
 
 ## Foundation for a stable open-source release
 
-- Complete the OrbitQL rename in package metadata, imports, links, and repository references.
+- Complete the VoidQL rename in package metadata, imports, links, and repository references.
 - Define supported runtime, TypeScript, Drizzle, and database versions.
 - Publish a package and reproducible installation path.
 - Align runtime operators with exported types.
@@ -32,4 +32,4 @@ This page separates hardening work from product direction. It is not a promise o
 > [!NOTE]
 > SaaS capabilities and subscription tiers are planned direction. They are not features of the supplied open-source repository snapshot.
 
-[← Develop OrbitQL](Develop-OrbitQL) · [FAQ →](FAQ)
+[← Develop VoidQL](Develop-VoidQL) · [FAQ →](FAQ)
