@@ -1,4 +1,4 @@
-OrbitQL conditions can refer to incoming data and contextual values, allowing authorization to depend on the requested mutation.
+VoidQL conditions can refer to incoming data and contextual values, allowing authorization to depend on the requested mutation.
 
 ## Payload references
 
@@ -38,6 +38,6 @@ This represents a transition rule: requesting `approved` is allowed only when th
 The current code returns generic thrown errors rather than a stable, typed error taxonomy. Applications should avoid exposing raw error messages to untrusted clients and should map failures to their own API error contract.
 
 > [!IMPORTANT]
-> OrbitQL policy checks complement database constraints; they do not replace `NOT NULL`, unique, foreign-key, check constraints, or transaction isolation appropriate to the domain.
+> VoidQL policy checks complement database constraints; they do not replace `NOT NULL`, unique, foreign-key, check constraints, or transaction isolation appropriate to the domain.
 
 [← Authorization Patterns](Authorization-Patterns) · [Triggers & Extensibility →](Triggers-and-Extensibility)
