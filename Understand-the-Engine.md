@@ -9,7 +9,7 @@
 
 ## Request processing pipeline
 
-![OrbitQL processing pipeline](assets/pipeline.svg)
+![VoidQL processing pipeline](assets/pipeline.svg)
 
 The engine resolves the table and endpoint first. It selects the role permission branch, builds policy row constraints, validates request fields, resolves data, and builds an executable Drizzle operation.
 
@@ -41,6 +41,6 @@ The resolver supports contextual tokens used in repository examples, including u
 - The plan/execution split allows validation before the operation runs.
 - Triggers execute within the database transaction.
 
-For contributor setup, continue to [Develop OrbitQL](Develop-OrbitQL).
+For contributor setup, continue to [Develop VoidQL](Develop-VoidQL).
 
 [← Operators](Operators) · [Security →](Security)
