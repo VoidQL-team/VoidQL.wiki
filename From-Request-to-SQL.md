@@ -1,4 +1,4 @@
-![OrbitQL processing pipeline](assets/pipeline.svg)
+![VoidQL processing pipeline](assets/pipeline.svg)
 
 ## 1. Resolve the table and endpoint
 
@@ -6,7 +6,7 @@
 
 ## 2. Resolve permissions
 
-OrbitQL reads `allowed`/`allow` and `disallowed`/`deny` from the selected role. It validates requested fields against the table map and applicable endpoint policy.
+VoidQL reads `allowed`/`allow` and `disallowed`/`deny` from the selected role. It validates requested fields against the table map and applicable endpoint policy.
 
 ## 3. Combine row constraints
 

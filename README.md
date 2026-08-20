@@ -1,10 +1,10 @@
-# OrbitQL Wiki package
+# VoidQL Wiki package
 
 This folder is ready to use as a GitHub Wiki repository.
 
 ## Publish
 
-1. Enable the Wiki in the OrbitQL repository settings.
+1. Enable the Wiki in the VoidQL repository settings.
 2. Clone the Wiki repository: `git clone https://github.com/OWNER/REPOSITORY.wiki.git`.
 3. Copy the contents of this folder into that clone, preserving `assets/`, `_Sidebar.md`, and `_Footer.md`.
 4. Replace `DEMO_URL` and verify repository-specific links.
